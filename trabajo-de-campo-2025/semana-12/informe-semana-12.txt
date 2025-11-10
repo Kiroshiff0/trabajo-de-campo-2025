@@ -1,0 +1,46 @@
+FACULTAD DE INGENIERÍA
+CARRERA DE INGENIERÍA DE SISTEMAS COMPUTACIONALES
+INFORME PROYECTO 
+Autores:
+Aquino Romero, Dani Jhoel (%100)
+ Marin Caruajulca, Jhon Alex (%100)
+ Villacorta Chávez, Claudia Alexandra (%100)
+ Tomanguilla Vega, Renato Franchesco (%100)
+Curso:
+Técnicas de Programación Orientada Objetos
+Docente del Curso:
+Torrel Villanueva, Manuel Eduardo
+Cajamarca – Perú
+2025-1
+INFORME DE TRABAJO DE CAMPO – SEMANA 12
+1. Introducción
+Durante la semana 12 se dio inicio a la fase de implementación técnica del proyecto “Sistema de Control de Asistencia Escolar usando DNI”, aplicando los conocimientos de programación orientada a objetos en Java.
+El propósito fue trasladar los requerimientos funcionales y las historias de usuario definidas en las semanas anteriores a un entorno de desarrollo funcional, garantizando que cada módulo cumpla con la lógica de negocio planteada.
+Esta etapa fue clave para convertir la documentación en un sistema real, capaz de registrar, consultar y gestionar la asistencia de los estudiantes de manera automatizada.
+2. Objetivos
+Objetivo general
+Implementar los requerimientos funcionales y las historias de usuario del proyecto mediante el uso del lenguaje Java.
+Objetivos específicos
+Desarrollar clases y métodos que cumplan los requerimientos establecidos.
+Asociar cada requerimiento con su historia de usuario correspondiente.
+Validar el correcto funcionamiento de las implementaciones mediante pruebas básicas.
+Documentar el avance técnico en una tabla de control.
+3. Desarrollo
+Durante esta semana se trabajó en la implementación de las funcionalidades principales del sistema.
+Se crearon las clases Estudiante.java, Asistencia.java, ControlAsistencias.java y ArchivoEstudiantes.java, aplicando principios de POO como encapsulamiento, modularidad y reutilización.
+Tabla de control de implementación
+4. Git Flow del proceso de desarrollo
+Se implementó un flujo de trabajo colaborativo en GitHub basado en Git Flow:
+Rama main: versión estable del sistema.
+Rama develop: rama de integración de cambios.
+Ramas feature: cada integrante desarrolla una función específica.
+Ramas hotfix: corrección de errores detectados durante pruebas.
+5. Conclusiones
+Se logró implementar la estructura básica del sistema, cumpliendo con los requerimientos esenciales.
+Las clases diseñadas permiten gestionar estudiantes y asistencias de manera modular.
+El uso de Git Flow facilitó la colaboración y la integración del código sin conflictos.
+Quedaron definidos los cimientos técnicos para la fase de validación (Semana 13).
+6. Recomendaciones
+Completar la implementación de los módulos de respaldo y restauración.
+Aplicar pruebas de usuario para validar criterios de aceptación.
+Documentar el uso del sistema con un manual básico.

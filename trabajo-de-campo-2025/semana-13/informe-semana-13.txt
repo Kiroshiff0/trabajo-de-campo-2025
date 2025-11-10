@@ -1,0 +1,53 @@
+FACULTAD DE INGENIERÍA
+CARRERA DE INGENIERÍA DE SISTEMAS COMPUTACIONALES
+INFORME PROYECTO 
+Autores:
+Aquino Romero, Dani Jhoel (%100)
+ Marin Caruajulca, Jhon Alex (%100)
+ Villacorta Chávez, Claudia Alexandra (%100)
+ Tomanguilla Vega, Renato Franchesco (%100)
+Curso:
+Técnicas de Programación Orientada  Objetos
+Docente del Curso:
+Torrel Villanueva, Manuel Eduardo
+Cajamarca – Perú
+2025-1
+INFORME DE TRABAJO DE CAMPO – SEMANA 13
+1. Introducción
+Durante la semana 13 del trabajo de campo se desarrolló la actualización de los requerimientos del sistema y la validación de criterios de aceptación.
+Además, se consolidó la estructura de control de versiones mediante la metodología Git Flow, con el fin de garantizar un desarrollo colaborativo ordenado, seguro y trazable.
+El objetivo principal de esta etapa fue evidenciar el cumplimiento de las funcionalidades implementadas, evaluar su alineación con las historias de usuario y reforzar la organización técnica del repositorio del proyecto.
+2. Objetivos
+Objetivo general
+Actualizar el estado de los requerimientos funcionales y los criterios de aceptación del proyecto, documentando los avances logrados mediante una tabla de control y la aplicación de un flujo de trabajo Git Flow.
+Objetivos específicos
+Revisar y actualizar los requerimientos implementados.
+Evaluar los criterios de aceptación de las historias de usuario.
+Diseñar la tabla de control de implementación.
+Establecer el flujo Git Flow como modelo de desarrollo colaborativo.
+3. Desarrollo
+Durante esta semana, el equipo realizó la verificación técnica de las funcionalidades ya implementadas y la validación del cumplimiento de los criterios de aceptación, asegurando que las respuestas del sistema correspondieran con los escenarios definidos.
+3.1 Tabla de control de requerimientos
+4. Flujo de trabajo – Git Flow
+Se aplicó la metodología Git Flow para mantener el control de versiones y las fases de desarrollo:
+Main: contiene la versión estable y funcional del sistema.
+Develop: integra los cambios provenientes de las ramas feature.
+Feature: cada integrante del equipo desarrolló una característica específica (por ejemplo: registro, reportes, validación de DNI).
+Hotfix: destinada a corregir errores urgentes sin afectar la rama principal.
+Release: utilizada para preparar la entrega final del sistema.
+Este flujo permitió mantener un proceso organizado, con commits claros, revisiones colaborativas y trazabilidad de los cambios realizados.
+5. Anexos de las actividades realizadas
+Durante esta semana se realizaron:
+Pruebas de validación de los requerimientos implementados.
+Actualización del repositorio GitHub con commits documentados.
+Capturas de la consola que evidencian el funcionamiento de las funciones principales.
+Organización de las ramas y confirmación de merge exitosos.
+6. Conclusiones
+Se logró actualizar correctamente el estado de los requerimientos funcionales, validando el cumplimiento de la mayoría de los criterios de aceptación.
+El flujo de trabajo en Git Flow fortaleció la organización del equipo, permitiendo un desarrollo colaborativo más seguro.
+El sistema muestra estabilidad en las operaciones de registro, consulta y almacenamiento.
+Solo algunos módulos (respaldo y restauración) permanecen en desarrollo y serán completados en la siguiente etapa.
+7. Recomendaciones
+Continuar aplicando Git Flow en futuras versiones para mantener la trazabilidad de cambios.
+Integrar pruebas automatizadas para validar los criterios de aceptación más rápidamente.
+Incluir documentación técnica en el repositorio para facilitar futuras mejoras o mantenimiento.
